@@ -13,13 +13,13 @@
     "dictionary",
     "spelling"
   ],
-  "homepage": "https://github.com/dicaire/cspell-dict-fr-ca#readme",
+  "homepage": "https://github.com/bhdicaire/cspell-dict-fr-ca#readme",
   "bugs": {
-    "url": "https://github.com/dicaire/cspell-dict-fr-ca/issues"
+    "url": "https://github.com/bhdicaire/cspell-dict-fr-ca/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/dicaire/cspell-dict-fr-ca.git"
+    "url": "git+https://github.com/bhdicaire/cspell-dict-fr-ca.git"
   },
   "license": "MIT",
   "author": {

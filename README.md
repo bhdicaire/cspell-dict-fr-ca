@@ -13,7 +13,7 @@ The list is small on purpose: a word is added when a source supports it, not bec
 ## Install
 
 ```sh
-npm install --save-dev github:dicaire/cspell-dict-fr-ca
+npm install --save-dev github:bhdicaire/cspell-dict-fr-ca
 ```
 
 The package is installed from GitHub; it is not published on npm.
